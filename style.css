@@ -1,0 +1,935 @@
+/* Style for the loading screen */
+#loading-screen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(8, 217, 245, 0.8);
+  /* White background with slight transparency */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  /* Ensure it is on top of all other content */
+}
+
+#loading-screen img {
+  width: 100%;
+  /* Adjust size as needed */
+  height: auto;
+}
+
+
+.animated-image {
+  top: 9;
+  position: absolute;
+  transform: translate(99%, -90%);
+  opacity: 0;
+}
+
+.animated-image {
+  position: absolute;
+  transform: translate(89%, -90%);
+}
+
+
+
+/* Style for the animated image */
+.animated-image {
+  position: absolute;
+  width: 1px;
+  /* Initial size */
+  height: auto;
+  animation: spin-scale-fade-right 3s ease-in-out infinite;
+  /* Apply the animation */
+
+}
+
+.animated-image3 {
+  position: absolute;
+  right: 500PX;
+  width: 1px;
+  /* Initial size */
+
+  animation: spin-scale-fade 3s linear forwards;
+  /* Apply the animation */
+}
+
+.animated-image4 {
+  position: absolute;
+  left: 500PX;
+  width: 1px;
+  /* Initial size */
+  transform: translateX(90%, -90%);
+  animation: spin-scale-fade-left 3s ease-in-out infinite;
+  /* Apply the animation */
+}
+
+.animated-image5 {
+  position: absolute;
+  right: 30%;
+  top: 9%;
+  animation: spin-scale-fade 3s linear forwards;
+  /* Apply the animation */
+}
+
+.animated-image6 {
+  position: absolute;
+  left: 30%;
+  top: 3%;
+  margin: -50%;
+  animation: spin-scale-fade-right 3s ease-in-out infinite;
+  /* Apply the animation */
+}
+
+.animated-image7 {
+  position: absolute;
+  right: 30%;
+  top: 3%;
+  margin: 50%;
+  animation: spin-scale-fade-left 3s ease-in-out infinite;
+  /* Apply the animation */
+}
+
+.animated-image8 {
+  position: absolute;
+  left: 60%;
+  top: 9%;
+  margin: -50%;
+  animation: spin-scale-fade 3s linear forwards;
+  /* Apply the animation */
+}
+
+@keyframes spin-scale-fade-right {
+  100% {
+    transform: scale(1) rotate(0deg);
+    /* Ukuran normal, tidak ada rotasi */
+    opacity: 1;
+    /* Penuh */
+  }
+
+  50% {
+    transform: scale(0) rotate(-360deg);
+    /* Skala naik dan rotasi 180 derajat */
+    opacity: 1;
+    /* Setengah memudar */
+  }
+
+  0% {
+    transform: scale(0) rotate(720deg);
+    /* Skala menjadi 0 dan rotasi penuh */
+    opacity: 1;
+    /* Memudar sepenuhnya */
+  }
+}
+
+
+@keyframes spin-scale-fade-left {
+  100% {
+    transform: scale(1) rotate(0deg);
+    /* Ukuran normal, tidak ada rotasi */
+    opacity: 1;
+    /* Penuh */
+  }
+
+  50% {
+    transform: scale(0) rotate(360deg);
+    /* Skala naik dan rotasi -180 derajat (ke kiri) */
+    opacity: 1;
+    /* Setengah memudar */
+  }
+
+  0% {
+    transform: scale(0) rotate(-720deg);
+    /* Skala menjadi 0 dan rotasi penuh ke kiri */
+    opacity: 1;
+    /* Memudar sepenuhnya */
+  }
+}
+
+
+/* Keyframes for spinning, scaling, and fading out */
+@keyframes spin-scale-fade {
+  100% {
+    transform: scale(1) rotate(90deg);
+    opacity: 1;
+  }
+
+  50% {
+    transform: scale(0) rotate(360deg);
+    opacity: 1;
+  }
+
+  0% {
+    transform: scale(0) rotate(720deg);
+    opacity: 1;
+  }
+}
+
+
+
+
+
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f4f4f4;
+  cursor: none;
+  /* Menghilangkan kursor bawaan browser */
+
+}
+
+.custom-cursor {
+  position: absolute;
+  width: 90px;
+  /* Ukuran kursor */
+  height: 90px;
+  background-image: url('5f037c5eee5735c790efd50bdd99c258.gif');
+  /* Ganti dengan jalur gambar kursor Anda */
+  background-size: cover;
+  pointer-events: none;
+  /* Agar kursor tidak menghalangi klik */
+  z-index: 1900;
+  transform: translate(-50%, -50%);
+
+}
+
+
+.navbar {
+  cursor: inherit;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, rgb(113, 224, 122, 100%), rgb(233, 101, 204, 100%));
+  padding: 15px;
+  position: fixed;
+  overflow: hidden;
+  /* Menghindari perubahan ukuran navbar */
+  justify-content: space-between;
+  /* Membuat navbar tetap di posisi atas */
+  top: 0;
+  /* Mengatur jarak dari bagian atas halaman */
+  left: 0;
+  /* Mengatur jarak dari kiri */
+  width: 100%;
+  /* Lebar navbar mengikuti seluruh lebar layar */
+  z-index: 1000;
+  /* Pastikan navbar berada di atas elemen lain */
+
+}
+
+.logo a {
+  cursor: inherit;
+  color: #fff;
+  font-size: 24px;
+  text-decoration: none;
+}
+
+.nav-links {
+  cursor: inherit;
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  cursor: inherit;
+  margin-left: 20px;
+  transform: translateX(400px);
+}
+
+.nav-links li a {
+  cursor: inherit;
+  display: inline-block;
+  padding: 10px 20px;
+
+  /* Membuat bentuk pil */
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+  transition: all 0.3s ease;
+  /* Menambahkan transisi untuk perubahan efek */
+}
+
+.Home {
+  cursor: inherit;
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 25px;
+  /* Membuat bentuk pil */
+  background-color: #ffffffcb;
+  /* Warna latar belakang default */
+
+}
+
+
+.nav-links li a:hover {
+  cursor: inherit;
+  background-color: #000000;
+  /* Warna latar belakang saat hover */
+  font-size: 20px;
+  padding: 10px 20px;
+  border-radius: 10px;
+
+
+}
+
+.nav-links li a:active {
+  cursor: inherit;
+  background-color: #298dc7;
+  /* Warna latar belakang saat ditekan */
+  font-size: 20px;
+  /* Ukuran font saat ditekan */
+
+}
+
+.nav-links li a:hover {
+  cursor: inherit;
+  color: #ffffff;
+}
+
+.link,
+.img {
+  position: absolute;
+  cursor: inherit;
+}
+
+
+
+
+/* Gaya dasar untuk ikon/tombol */
+#icon {
+  position: absolute;
+  cursor: inherit;
+  /* Ubah kursor menjadi pointer */
+  right: 1%;
+
+  padding: 10px;
+  /* Padding untuk ukuran ikon/tombol */
+  display: flex;
+  /* Mengatur konten ikon agar bisa disejajarkan */
+  align-items: center;
+  /* Menyelaraskan vertikal */
+  justify-content: center;
+  /* Menyelaraskan horizontal */
+  transition: all 0.3s ease;
+  /* Transisi halus untuk efek hover */
+}
+
+
+
+
+
+/*judul blue archive*/
+#myBtn {
+  pointer-events: none;
+  cursor: inherit;
+  top: -12%;
+  position: fixed;
+  left: 190px;
+  z-index: 99;
+  font-size: 18px;
+  border: none;
+  background-color: transparent;
+  outline: red;
+
+  padding: 15px;
+  border-radius: 30px 30px 30px;
+}
+
+#myBtn:hover {
+  background-color: transparent;
+}
+
+
+#myImg {
+  background-color: transparent;
+  width: 600px;
+  height: 1000px;
+  transition: transform 0.6s ease-in-out, width 0.6s ease-in-out, height 0.6s ease-in-out, opacity 0.6s ease-in-out;
+  /* Menambahkan durasi dan easing */
+  transform: translate(-30%, 0%);
+}
+
+
+/* menu */
+
+
+
+
+.background3 {
+  position: absolute;
+  width: 100%;
+  height: 100vh;
+  /* Menutupi seluruh tinggi viewport */
+  background-image: url('gambar/end_chg.png');
+  /* Ganti dengan path gambar yang diinginkan */
+  background-size: cover;
+  /* Menutupi seluruh area tanpa mengubah aspek rasio gambar */
+  background-position: center;
+  /* Menempatkan gambar di tengah */
+  background-repeat: no-repeat;
+  /* Menghindari pengulangan gambar */
+  left: -30%;
+  mask-image: linear-gradient(to right, transparent, black 20%, black 80%, transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, black 20%, black 80%, transparent);
+  opacity: 90%;
+
+  /* Menambahkan animasi bergerak dari kiri ke kanan */
+  animation: slide-left-right 5s ease-out forwards;
+  /* Animasi selama 2 detik */
+}
+
+@keyframes slide-left-right {
+  0% {
+    transform: translateX(-100%);
+    /* Memulai dari luar layar sebelah kiri */
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateX(0);
+    /* Bergerak ke posisi normal */
+    opacity: 0.9;
+  }
+}
+
+
+.background-box {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  /* Menutupi seluruh tinggi viewport */
+  background-image: url('gambar/comu_bg.png');
+  /* Ganti dengan path gambar yang diinginkan */
+  background-size: cover;
+  /* Menutupi seluruh area tanpa mengubah aspek rasio gambar */
+  background-position: center;
+  /* Menempatkan gambar di tengah */
+  background-repeat: no-repeat;
+  /* Menghindari pengulangan gambar */
+  display: flex;
+  justify-content: center;
+  /* Menempatkan konten di tengah secara horizontal */
+  align-items: center;
+  /* Menempatkan konten di tengah secara vertikal */
+  color: white;
+  /* Warna teks untuk kontras dengan gambar */
+  text-align: center;
+  /* Menyelaraskan teks di tengah */
+  padding: 20px;
+
+}
+
+.imagelogo {
+  position: absolute;
+  width: 50%;
+  height: 50%;
+  z-index: 99;
+  transform: translate(-40%, -50%);
+  padding: 9px;
+  /* Memulai dengan elemen tidak terlihat */
+  transition: opacity 0.5s ease-in-out;
+  animation: slideIn 5s ease-in forwards;
+  /* Menambahkan animasi slideIn */
+  top: 60%;
+}
+
+.imagelogodua {
+  position: absolute;
+  width: 50%;
+  height: 50%;
+  z-index: 99;
+  transform: translate(6%, -50%);
+  padding: 9px;
+  /* Memulai dengan elemen tidak terlihat */
+  transition: opacity 0.5s ease-in-out;
+  animation: slideIn 5s ease-in forwards;
+  /* Menambahkan animasi slideIn */
+  top: 60%;
+}
+
+.momoi {
+  top: 50%;
+  position: absolute;
+  transform: translate(150%, -30%);
+  opacity: 0;
+  /* Memulai dengan elemen tidak terlihat */
+  transition: opacity 0.5s ease-in-out;
+  animation: slideIn 5s ease-in forwards;
+  /* Menambahkan animasi slideIn */
+}
+
+.momoimaid {
+  top: 50%;
+  position: absolute;
+  transform: translate(110%, -30%);
+  opacity: 0;
+  /* Memulai dengan elemen tidak terlihat */
+  transition: opacity 0.5s ease-in-out;
+  animation: slideIn 5s ease-in forwards;
+  /* Menambahkan animasi slideIn */
+}
+
+video {
+  top: 70%;
+  position: absolute;
+  transform: translate(-210%, -110%);
+  opacity: 0;
+  /* Memulai dengan elemen tidak terlihat */
+  transition: opacity 0.9s ease-in-out;
+  animation: slideIn 5s ease-in forwards;
+  /* Menambahkan animasi slideIn */
+  width: 60%;
+  height: 60%;
+}
+
+.latarvideo {
+  top: 70%;
+  position: absolute;
+  transform: translate(-164%, -110%);
+  opacity: 0;
+  /* Memulai dengan elemen tidak terlihat */
+  transition: opacity 0.9s ease-in-out;
+  animation: slideIn 5s ease-in forwards;
+  /* Menambahkan animasi slideIn */
+  width: 90%;
+  height: 60%;
+}
+
+.videodua {
+  top: 70%;
+  position: absolute;
+  transform: translate(-140%, -110%);
+  opacity: 0;
+  /* Memulai dengan elemen tidak terlihat */
+  transition: opacity 0.9s ease-in-out;
+  animation: slideIn 5s ease-in forwards;
+  /* Menambahkan animasi slideIn */
+  width: 60%;
+  height: 60%;
+}
+
+.latarvideodua {
+  top: 70%;
+  position: absolute;
+  transform: translate(-119%, -110%);
+  opacity: 0;
+  /* Memulai dengan elemen tidak terlihat */
+  transition: opacity 0.9s ease-in-out;
+  animation: slideIn 5s ease-in forwards;
+  /* Menambahkan animasi slideIn */
+  width: 90%;
+  height: 60%;
+}
+
+
+@keyframes slideIn {
+  from {
+    left: 100px;
+    /* Mulai dari luar jangkauan sebelah kiri */
+    opacity: 0;
+    /* Memulai dengan elemen tidak terlihat */
+  }
+
+  to {
+    left: 0;
+    /* Berakhir pada posisi normal */
+    opacity: 1;
+    /* Menjadi sepenuhnya terlihat */
+  }
+}
+
+.midori {
+  top: 50%;
+  position: absolute;
+  transform: translate(150%, -30%);
+  opacity: 0;
+  /* Memulai dengan elemen tidak terlihat */
+  transition: opacity 0.5s ease-in-out;
+  animation: slideIn 5s ease-in forwards;
+  /* Menambahkan animasi slideIn */
+}
+
+.midorimaid {
+  top: 50%;
+  position: absolute;
+  transform: translate(169%, -30%);
+  opacity: 0;
+  /* Memulai dengan elemen tidak terlihat */
+  transition: opacity 0.5s ease-in-out;
+  animation: slideIn 5s ease-in forwards;
+  /* Menambahkan animasi slideIn */
+}
+
+.momoigif,
+.img {
+  position: absolute;
+  mix-blend-mode: multiply;
+  top: 30%;
+  width: 10px;
+  height: 10px;
+  right: 50%;
+
+
+
+
+}
+
+.tombol {
+  display: flex;
+  position: absolute;
+  bottom: 0;
+  width: 900px;
+  margin: 20px auto;
+}
+
+
+
+
+
+.button {
+  background-color: #333;
+  /* Warna latar belakang tombol */
+  border: none;
+  margin: 0 15px;
+  /* Jarak horizontal antar tombol */
+  cursor: inherit;
+  width: 30px;
+  /* Lebar tombol */
+  height: 30px;
+  /* Tinggi tombol */
+  font-size: 24px;
+  /* Ukuran font */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  /* Bayangan tombol */
+  transition: all 0.3s ease;
+  /* Transisi halus untuk semua perubahan */
+
+}
+
+
+.button:hover {
+  background-color: #555;
+  /* Warna latar belakang saat hover */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+  /* Bayangan saat hover */
+  transform: scale(1.1);
+  /* Membesarkan tombol saat hover*/
+}
+
+
+.button:focus {
+  outline: none;
+  background: linear-gradient(-90deg, rgba(0, 183, 255, 0.5), rgba(6, 101, 117, 0.5));
+  /* Mengubah warna latar belakang saat tombol fokus */
+  border-radius: 90%;
+  height: 50px;
+  width: 50px;
+
+}
+
+
+
+
+/*button images*/
+
+.buttonimg {
+  background-color: transparent;
+  /* Warna latar belakang tombol */
+  border: none;
+  margin: 0 15px;
+  /* Jarak horizontal antar tombol */
+  cursor: inherit;
+  width: 30px;
+  /* Lebar tombol */
+  height: 30px;
+  /* Tinggi tombol */
+  font-size: 24px;
+  /* Ukuran font */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* Bayangan tombol */
+  transition: all 0.3s ease;
+  /* Transisi halus untuk semua perubahan */
+
+}
+
+
+.buttonimg:hover {
+  background-color: #555;
+  /* Warna latar belakang saat hover */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+  /* Bayangan saat hover */
+  transform: scale(1.1);
+  /* Membesarkan tombol saat hover*/
+}
+
+
+.buttonimg:focus {
+  outline: none;
+  /* Menghapus outline default saat tombol fokus */
+
+
+}
+
+
+
+/*buku biasa*/
+
+.image-container {
+  top: 30%;
+  position: absolute;
+  width: 300px;
+  height: 400px;
+  transform: translate(-103%, -30%);
+
+
+}
+
+.image-container img {
+  width: 30%;
+  height: 30%;
+  object-fit: cover;
+}
+
+.hover-text {
+  width: 300px;
+  height: 400px;
+  position: absolute;
+  top: 0;
+  color: rgb(5, 5, 5);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  z-index: 999;
+  transform: translate(40%, -0%);
+  background-image: url(gambar/pngegg.png);
+  background-size: cover;
+  /* atau bisa gunakan 'contain', 'auto', atau ukuran spesifik seperti '100% 100%' */
+  background-position: center;
+  /* Untuk menempatkan gambar di tengah */
+}
+
+.image-container:hover .hover-text {
+  opacity: 100%;
+}
+
+
+
+.image {
+  width: 100%;
+  height: auto;
+  transition: transform 0.5s ease;
+  /* Menambahkan transisi untuk animasi yang halus */
+}
+
+.image-container:hover .image {
+  transform: translateX(-59px);
+  /* Menggeser gambar ke kiri sejauh 100px saat di-hover */
+}
+
+
+
+
+
+/*buku biasa*/
+
+.image-containermaid {
+  top: 30%;
+  position: absolute;
+  width: 300px;
+  height: 400px;
+  transform: translate(-35%, -30%);
+
+
+}
+
+.image-containermaid img {
+  width: 30%;
+  height: 30%;
+  object-fit: cover;
+}
+
+.hover-textmaid {
+  width: 300px;
+  height: 400px;
+  position: absolute;
+  top: 0;
+  color: rgb(5, 5, 5);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  z-index: 999;
+  transform: translate(40%, -0%);
+  background-image: url(gambar/pngegg.png);
+  background-size: cover;
+  /* atau bisa gunakan 'contain', 'auto', atau ukuran spesifik seperti '100% 100%' */
+  background-position: center;
+  /* Untuk menempatkan gambar di tengah */
+}
+
+.image-containermaid:hover .hover-textmaid {
+  opacity: 100%;
+}
+
+
+.imagemaid {
+  width: 100%;
+  height: auto;
+  transition: transform 0.5s ease;
+  /* Menambahkan transisi untuk animasi yang halus */
+}
+
+.image-containermaid:hover .imagemaid {
+  transform: translateX(-59px);
+  /* Menggeser gambar ke kiri sejauh 100px saat di-hover */
+}
+
+
+table {
+  position: absolute;
+  width: 90%;
+  transform: translate(-50%, -0%);
+  bottom: 70%;
+
+}
+
+td {
+  width: 50%;
+  border: 1px solid #ccc;
+
+}
+
+.imgo {
+  max-width: 100px;
+  height: auto;
+  transform: translate(60%, -0%);
+}
+
+.imgo3 {
+  max-width: 100px;
+  height: auto;
+  transform: translate(88%, -0%);
+}
+
+
+
+.tab {
+  position: absolute;
+  width: 90%;
+  transform: translate(-50%, -0%);
+  bottom: 30%;
+
+}
+
+.tab3 {
+  position: absolute;
+  width: 90%;
+  transform: translate(-50%, -0%);
+  bottom: 10%;
+
+}
+
+.td3 {
+  transform: translate(0%, 50%);
+}
+
+.imgtab3 {
+  transform: translate(199%, 0%);
+}
+
+
+.story {
+  bottom: 0;
+  right: 0;
+  padding: 0;
+  top: 14%;
+  height: 19%;
+  width: 15%;
+  position: absolute;
+}
+
+a {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+
+
+#audioImage {
+  cursor: inherit;
+  bottom: 0;
+  right: 5%;
+  padding: 0;
+  top: 90%;
+  height: 50px;
+  width: 50px;
+  position: absolute;
+}
+
+#audioImage.playing {
+  content: url('pause-icon.png');
+  /* Ganti gambar ketika audio diputar */
+  bottom: 0;
+  right: 0;
+  padding: 0;
+  top: 14%;
+
+  width: 15%;
+  position: absolute;
+}
+
+
+#audioImage:hover {
+  background-color: #555;
+  /* Warna latar belakang saat hover */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+  /* Bayangan saat hover */
+  transform: scale(1.1);
+  /* Membesarkan tombol saat hover*/
+  border-radius: 90%;
+}
+
+
+#audioImage.playing:focus {
+  outline: none;
+  background: linear-gradient(-90deg, rgba(0, 183, 255, 0.5), rgba(6, 101, 117, 0.5));
+  /* Mengubah warna latar belakang saat tombol fokus */
+  border-radius: 90%;
+
+
+}
+
+
+#imggo {
+  cursor: inherit;
+  bottom: 0;
+  right: 0%;
+  padding: 0;
+  top: 30%;
+  height: 500px;
+  width: 500px;
+  position: absolute;
+ mix-blend-mode: screen;
+}

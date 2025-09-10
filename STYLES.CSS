@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f4;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333;
+    padding: 15px;
+    position: fixed;
+    overflow: hidden; /* Menghindari perubahan ukuran navbar */
+    justify-content: space-between;
+    /* Membuat navbar tetap di posisi atas */
+    top: 0;
+    /* Mengatur jarak dari bagian atas halaman */
+    left: 0;
+    /* Mengatur jarak dari kiri */
+    width: 100%;
+    /* Lebar navbar mengikuti seluruh lebar layar */
+    z-index: 1000;
+    /* Pastikan navbar berada di atas elemen lain */
+
+}
+
+.logo a {
+    color: #fff;
+    font-size: 24px;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+    
+    margin-left: 20px;
+    transform: translateX(400px);
+}
+
+.nav-links li a {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 25px; /* Membuat bentuk pil */
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: all 0.3s ease; /* Menambahkan transisi untuk perubahan efek */
+  }
+  .Home {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 25px; /* Membuat bentuk pil */
+    background-color: #ffffffcb; /* Warna latar belakang default */
+    
+  }
+
+
+  .nav-links li a:hover {
+   
+    background-color: #fffdfd; /* Warna latar belakang saat hover */
+    font-size: 20px
+    
+  }
+  
+  .nav-links li a:active {
+    background-color: #ffa703; /* Warna latar belakang saat ditekan */
+    font-size: 20px; /* Ukuran font saat ditekan */
+    
+  }
+
+.nav-links li a:hover {
+    color: #000000;
+}
+
+.burger {
+    display: none;
+    cursor: pointer;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 20px;
+}
+
+.burger div {
+    width: 25px;
+    height: 3px;
+    background-color: white;
+    transition: all 0.3s ease;
+}
+
+
+
+#myBtn {
+top: 3%;
+    position: fixed;
+    left: 300px;
+    z-index: 99;
+    font-size: 18px;
+    border: none;
+    outline: none;
+    background-color: red;
+    color: white;
+    cursor: pointer;
+    padding: 15px;
+    border-radius: 4px;
+}
+
+#myBtn:hover {
+    background-color: #555;
+}
+
+
+#myImg {
+    width: 90px;
+    height: 90px;
+    transition: transform 0.6s ease-in-out, width 0.6s ease-in-out, height 0.6s ease-in-out, opacity 0.6s ease-in-out;
+    /* Menambahkan durasi dan easing */
+}
